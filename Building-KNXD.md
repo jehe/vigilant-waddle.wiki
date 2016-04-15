@@ -36,7 +36,7 @@ add the user knxd to Groups tty & dialout
 `sudo usermod -a -G dialout knxd `  
 customize knxd configuration   
 `sudo nano /etc/knxd.conf`   
-`KNXD_OPTS="-t 0xffc -f 9 -D -T -R -S -b tpuarts:/dev/ttyAMA0" (adapt to your needs and save) `   
+`KNXD_OPTS="-t 65535 -D -T -R -S -b tpuarts:/dev/ttyAMA0" (adapt to your needs and save) `   
 `sudo systemctl daemon-reload`  
 reboot raspberry pi  
 `sudo reboot`  
