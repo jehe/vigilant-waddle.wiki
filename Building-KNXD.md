@@ -1,5 +1,5 @@
-$ sudo raspi-config   
-In 9 Advanced go to A8 Serial and disable the service   
+`$ sudo raspi-config`     
+In `9 Advanced` go to `A8 Serial` and disable the service   
 download the necessary packages  
 `sudo apt-get install lsof debhelper cdbs autoconf automake libtool libusb-1.0-0-dev libsystemd-daemon-dev base-files dh-systemd`   
 knxd downloaden       
