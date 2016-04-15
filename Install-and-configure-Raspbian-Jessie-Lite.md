@@ -61,7 +61,7 @@ generic 105-key (Intl) PC should work for mosty keyboards; see if you can find t
 go to 'Advanced Options' and select 'Hostname' to change what your raspberry pi will be called  
 feel free to change any other options; the options involving the default user will not work if you deleted the user 'pi'  
 use the right arrow key to select 'Finish' and arrow over to reboot now  
-`sudo apt-get update && sudo apt-get upgrade && reboot`  
+`sudo apt-get update && sudo apt-get dist-upgrade && reboot`  
 just press 'Enter' when asked if you would like to continue  
 this update/upgrade the system and kernel and reboot  
 (OPTIONAL)- Check your firmware and raspbian version  
