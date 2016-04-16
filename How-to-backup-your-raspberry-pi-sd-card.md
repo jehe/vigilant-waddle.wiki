@@ -1,3 +1,12 @@
+`fdisk -l`  
+will list the partitions  
+
+`mount`   
+will tell you which are mounted  
+
+`dmesg`   
+will tell you which device appeared when a new hardware is attached  
+
 rpi-clone is a shell script that will back up (clone using dd and rsync) a running Raspberry Pi file system to a destination SD card 'sdN' plugged into a Pi USB port (via a USB card reader).
 
 I use it to maintain backups of several Pi SD cards I have and the destination backup SD cards can be a different size (smaller or larger) than the booted SD card. rpi-clone works on Raspberry Pi distributions which have a VFAT boot partition 1 and a Linux root partition 2. Tested on Raspbian but should work on other distributions which have this same two partition structure. rpi-clone does not work with NOOBS.
