@@ -58,3 +58,4 @@ When the process is complete, the script will ask if it should unmount the card 
 
 
 Bill Wilson billw--at--gkrellm.net 
+edited by jehe
