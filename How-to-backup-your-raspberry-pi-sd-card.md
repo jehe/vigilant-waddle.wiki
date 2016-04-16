@@ -10,7 +10,7 @@ If these partitions are not found (or -f), then rpi-clone will ask if it is OK t
 
 You should avoid running other disk writing programs when running rpi-clone, but I find rpi-clone works fine when I run it from a terminal window. However I usually do quit my browser first because a browser can be writing many temporary files.
 
-rpi-clone must be run as root and you must have the rsync program installed.  
+**rpi-clone must be run as root and you must have the rsync program installed**.  
 
 `apt-get update`  
 `apt-get install rsync`  
