@@ -1,12 +1,3 @@
-`fdisk -l`  
-will list the partitions  
-
-`mount`   
-will tell you which are mounted  
-
-`dmesg`   
-will tell you which device appeared when a new hardware is attached  
-
 rpi-clone is a shell script that will back up (clone using dd and rsync) a running Raspberry Pi file system to a destination SD card 'sdN' plugged into a Pi USB port (via a USB card reader).
 
 I use it to maintain backups of several Pi SD cards I have and the destination backup SD cards can be a different size (smaller or larger) than the booted SD card. rpi-clone works on Raspberry Pi distributions which have a VFAT boot partition 1 and a Linux root partition 2. Tested on Raspbian but should work on other distributions which have this same two partition structure. rpi-clone does not work with NOOBS.
@@ -41,9 +32,29 @@ or, use git to clone the repository:
 
 `$ git clone https://github.com/billw2/rpi-clone.git`   
 `$ cd rpi-clone`  
-`$ cp rpi-clone /usr/local/sbin`  
-For a French translation of rpi-clone by Mehdi HAMIDA, go to: https://github.com/idem2lyon/rpi-clone
+`$ cp rpi-clone /usr/local/sbin` 
 
-GTR2Fan on the Pi forums has instructions for putting rpi-clone into the menu of the desktop GUI: https://www.raspberrypi.org/forums/viewtopic.php?f=29&t=137693&p=914109#p914109
+If you're not sure that sda is the right card, you can run this command to list the cards connected to your Pi. 
+`fdisk -l` 
+The SD card slot with your running Pi system will show up as /dev/mmcblk0. Your blank card will be listed as /dev/sda1 (or possibly /dev/sdb1, if you have more than one USB card readers attached to the Pi). 
 
-Bill Wilson billw--at--gkrellm.net
+Note that you don't enter the '1' - if your card is listed as '/dev/sda1', then you would still enter 'sda' when you run the script ('sda' is the name of the card, 'sda1' is the name of the first partition on the card).
+
+Ok, so now you should be ready to run the commands  
+
+`cd /usr/local/sbin`  
+`chmod +x rpi-clone`  
+`./rpi-clone sda -f`  
+
+As noted earlier, the first parameter passed to the script is is the name of the target SD card, in this case 'sda'. The -f tells the script to entirely re-format the card.
+
+The script will ask you if you're sure you want to initialize the destination card. Type 'y', and hit the return key.   
+
+Next, the script will ask you if you want to give your new backup a label. It's not necessary to do this - just hit the return key.  
+
+Now it's time to wait - the process will take a little while.  
+
+When the process is complete, the script will ask if it should unmount the card with your new system clone/ Reply with 'y', and you're done!  
+
+
+Bill Wilson billw--at--gkrellm.net 
