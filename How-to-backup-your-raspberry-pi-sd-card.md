@@ -26,9 +26,9 @@ $ cd rpi-clone-master
 $ cp rpi-clone /usr/local/sbin
 or, use git to clone the repository:
 
-$ git clone https://github.com/billw2/rpi-clone.git 
-$ cd rpi-clone
-$ cp rpi-clone /usr/local/sbin
+`$ git clone https://github.com/billw2/rpi-clone.git`   
+`$ cd rpi-clone`  
+`$ cp rpi-clone /usr/local/sbin`  
 For a French translation of rpi-clone by Mehdi HAMIDA, go to: https://github.com/idem2lyon/rpi-clone
 
 GTR2Fan on the Pi forums has instructions for putting rpi-clone into the menu of the desktop GUI: https://www.raspberrypi.org/forums/viewtopic.php?f=29&t=137693&p=914109#p914109
