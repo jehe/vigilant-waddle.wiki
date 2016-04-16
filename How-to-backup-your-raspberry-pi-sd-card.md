@@ -34,8 +34,8 @@ or, use git to clone the repository:
 `$ cd rpi-clone`  
 `$ cp rpi-clone /usr/local/sbin` 
 
-If you're not sure that sda is the right card, you can run this command to list the cards connected to your Pi. 
-`fdisk -l` 
+If you're not sure that sda is the right card, you can run this command to list the cards connected to your Pi.   
+`fdisk -l`   
 The SD card slot with your running Pi system will show up as /dev/mmcblk0. Your blank card will be listed as /dev/sda1 (or possibly /dev/sdb1, if you have more than one USB card readers attached to the Pi). 
 
 Note that you don't enter the '1' - if your card is listed as '/dev/sda1', then you would still enter 'sda' when you run the script ('sda' is the name of the card, 'sda1' is the name of the first partition on the card).
