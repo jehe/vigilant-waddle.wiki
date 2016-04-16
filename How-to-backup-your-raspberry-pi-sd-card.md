@@ -19,7 +19,11 @@ If these partitions are not found (or -f), then rpi-clone will ask if it is OK t
 
 You should avoid running other disk writing programs when running rpi-clone, but I find rpi-clone works fine when I run it from a terminal window. However I usually do quit my browser first because a browser can be writing many temporary files.
 
-rpi-clone must be run as root and you must have the rsync program installed.
+rpi-clone must be run as root and you must have the rsync program installed.  
+
+`apt-get update`  
+`apt-get install rsync`  
+
 
 After rpi-clone is finished with the clone it pauses and asks for confirmation before unmounting the cloned to SD card. This is so you can go look at the clone results or make any custom final adjustments if needed. For example, I have a couple of Raspberry Pis and I use one as a master. When I clone for the benefit of the second Pi, I do a "cd /mnt/clone/etc" and fix the files needed to customize for the second Pi (well, actually I do that with a script that takes my desired Pi hostname as an argument). Either way, you typically might need to change at least these files:
 
