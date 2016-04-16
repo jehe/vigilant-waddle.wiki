@@ -14,9 +14,9 @@ rpi-clone must be run as root and you must have the rsync program installed.
 
 After rpi-clone is finished with the clone it pauses and asks for confirmation before unmounting the cloned to SD card. This is so you can go look at the clone results or make any custom final adjustments if needed. For example, I have a couple of Raspberry Pis and I use one as a master. When I clone for the benefit of the second Pi, I do a "cd /mnt/clone/etc" and fix the files needed to customize for the second Pi (well, actually I do that with a script that takes my desired Pi hostname as an argument). Either way, you typically might need to change at least these files:
 
-/etc/hostname           # I have one of rpi0, rpi0, ...
-/etc/hosts              # The localhost line should probably be changed
-/etc/network/interfaces # If you need to set up a static IP or alias
+`/etc/hostname`           # I have one of rpi0, rpi0, ...  
+`/etc/hosts`              # The localhost line should probably be changed  
+`/etc/network/interfaces` # If you need to set up a static IP or alias  
 If you cd into the /mnt/clone/tree to make some of these customizations or just to look around, don't forget to cd out of the /mnt/clone tree before telling rpi-clone to unmount.
 
 rpi-clone is on github, to get it and install it to /usr/local/sbin: Go to https://github.com/billw2/rpi-clone and download the zip file:
