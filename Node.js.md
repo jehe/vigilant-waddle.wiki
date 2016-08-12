@@ -11,8 +11,9 @@ It should return the current version.
 `sudo n stable`  
 `node -v` 
 ## remote debug Node module
+## IntelliJ IDEA 
 `node --debug=5858 main.js`  -->RPi  
 https://www.jetbrains.com/help/idea/2016.1/run-debug-configuration-node-js-remote-debug.html?origin=old_help  
-
-
+## Visual Studio
+https://channel9.msdn.com/Blogs/BeLux-Developer/NodeJs-remote-debugging-using-NTVS
  
