@@ -68,12 +68,12 @@ this update/upgrade the system and kernel and reboot
 `uname -r`  
 tells the kernel version you are using  
 `cat /etc/issue`
-tells the raspbian version you are using 
-login as root and configure a static IP Address
-Create new file /etc/systemd/network//etc/systemd/network/ Name is not importend, just the suffix/extension network.
-adjust the static ip to your needs
-`cd /etc/systemd/network/`
-`nano /etc/systemd/network/ `
+tells the raspbian version you are using.  
+login as root and configure a static IP Address. 
+Create new file /etc/systemd/network//etc/systemd/network/ Name is not importend, just the suffix/extension network. 
+adjust the static ip to your needs.  
+`cd /etc/systemd/network/` 
+`nano /etc/systemd/network/ ` 
 `[Match]
 # You can also use wildcards. Maybe you want enable dhcp
 # an all eth* NICs
