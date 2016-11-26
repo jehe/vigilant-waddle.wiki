@@ -68,5 +68,25 @@ this update/upgrade the system and kernel and reboot
 `uname -r`  
 tells the kernel version you are using  
 `cat /etc/issue`
-tells the raspbian version you are using  
+tells the raspbian version you are using 
+login as root and configure a static IP Address
+Create new file /etc/systemd/network//etc/systemd/network/ Name is not importend, just the suffix/extension network.
+adjust the static ip to your needs
+`cd /etc/systemd/network/`
+`nano /etc/systemd/network/ `
+`[Match]
+# You can also use wildcards. Maybe you want enable dhcp
+# an all eth* NICs
+Name=eth0
+[Network]
+#DHCP=v4
+# static IP
+# 192.168.2.100 netmask 255.255.255.0
+Address=192.168.2.100/124
+Gateway=192.168.2.1
+DNS=192.168.2.1
+# Route for Multicast Address EIB/KNX
+[Route]
+Destination=224.0.23.12/32`
+ 
 shutdown using the command 'sudo shutdown -h -P now'  
